@@ -37,7 +37,7 @@ gem "neighbor"
 gem "nokogiri"
 gem "redcarpet", "~> 3.6"
 gem "ruby_llm"
-gem "rumale-clustering", "~> 2.2"
+gem "rumale-clustering", "~> 2.3"
 gem "rumale-decomposition", "~> 2.2"
 gem "rumale-evaluation_measure", "~> 2.2"
 
