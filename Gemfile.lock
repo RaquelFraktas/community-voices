@@ -197,7 +197,7 @@ GEM
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
-    numo-narray-alt (0.11.3)
+    numo-narray-alt (0.12.1)
     ostruct (0.6.3)
     parallel (2.3.0)
     parser (3.3.14.0)
@@ -334,18 +334,18 @@ GEM
       marcel (>= 1.0, < 3)
       schematist (~> 1.1)
       zeitwerk (~> 2)
-    rumale-clustering (2.2.0)
-      numo-narray-alt (>= 0.9.10, < 0.12.0)
-      rumale-core (~> 2.2.0)
-    rumale-core (2.2.0)
+    rumale-clustering (2.3.0)
+      numo-narray-alt (>= 0.9.10, < 0.13.0)
+      rumale-core (~> 2.3.0)
+    rumale-core (2.3.0)
       csv (>= 3.1.9)
-      numo-narray-alt (>= 0.9.10, < 0.12.0)
-    rumale-decomposition (2.2.0)
-      numo-narray-alt (>= 0.9.10, < 0.12.0)
-      rumale-core (~> 2.2.0)
-    rumale-evaluation_measure (2.2.0)
-      numo-narray-alt (>= 0.9.10, < 0.12.0)
-      rumale-core (~> 2.2.0)
+      numo-narray-alt (>= 0.9.10, < 0.13.0)
+    rumale-decomposition (2.3.0)
+      numo-narray-alt (>= 0.9.10, < 0.13.0)
+      rumale-core (~> 2.3.0)
+    rumale-evaluation_measure (2.3.0)
+      numo-narray-alt (>= 0.9.10, < 0.13.0)
+      rumale-core (~> 2.3.0)
     schematist (1.1.0)
     securerandom (0.4.1)
     solid_cable (4.1.0)
@@ -427,7 +427,7 @@ DEPENDENCIES
   rubocop-rails-omakase
   ruby_llm
   rumale-clustering (~> 2.2)
-  rumale-decomposition (~> 2.2)
+  rumale-decomposition (~> 2.3)
   rumale-evaluation_measure (~> 2.2)
   solid_cable
   solid_cache
@@ -514,7 +514,7 @@ CHECKSUMS
   nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
   nokogiri (1.19.7-aarch64-linux-gnu) sha256=8f5e15d299602456406e1f03a9f3456cceb33a0722811e818d2ee2214eb4c84a
   nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
-  numo-narray-alt (0.11.3) sha256=808c6a56a05f1bdbab8f6032a7cd1321fadc07a6b42fb2bb103fc82a353cc2c8
+  numo-narray-alt (0.12.1) sha256=1b22591280b6ea9f24744855755c88dce472d4f66edcbea70417319fe178e508
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   parallel (2.3.0) sha256=f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
@@ -559,10 +559,10 @@ CHECKSUMS
   rubocop-rails-omakase (1.1.0) sha256=2af73ac8ee5852de2919abbd2618af9c15c19b512c4cfc1f9a5d3b6ef009109d
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   ruby_llm (2.2.3) sha256=a3b1ceccebde2894ca99e8b4d00a6329604f8481c78e7236526648a744c428fd
-  rumale-clustering (2.2.0) sha256=ae80dd70905e1c0656c2503b978ff5f164730f52f5f985c3b1b250f3664ff101
-  rumale-core (2.2.0) sha256=f1381f2004e04f777638b1e9a5df3fae87039034fd3ef9fa66b7ce3b560c2de8
-  rumale-decomposition (2.2.0) sha256=275058c63a370783a5bc110343a2c75986ada901b9ff2a5a0076f84f0efff1cb
-  rumale-evaluation_measure (2.2.0) sha256=55e52bfd1024daef870efa4f3daa215abf9a554f54a87614a2d1de8cc2cce3a7
+  rumale-clustering (2.3.0) sha256=997fdc3f53e385de7d127d3c77470968b76251fa2c77f9ca1a5c3dc28f02d53e
+  rumale-core (2.3.0) sha256=dc9b61dd40dea16bcb663a0e554844b7e273951839e69a7d5aa91848ef540090
+  rumale-decomposition (2.3.0) sha256=491d6cdfcff550cb0cb5ddb07df95e8afa537f84dc2ed444dee099c8080297ff
+  rumale-evaluation_measure (2.3.0) sha256=aed1ec377430f9da296b7a0aff55cda8005ce770f088a175954797381f252107
   schematist (1.1.0) sha256=905d8f0286830926e77e0d631bee325ee741c4b99640bc99735593b40ba73e7b
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   solid_cable (4.1.0) sha256=828e3d509207b82b4f05f4e9c85f696994710679b52d511aa7f97ebd212d3226
